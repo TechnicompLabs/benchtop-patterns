@@ -929,10 +929,10 @@ Requires:       pattern() = tc-benchtop_base
 
 ### Web console
 Requires:       cockpit
-# opens the firewall for Cockpit's web console (port 9090), so Cockpit is
-# reachable from other machines; the firewall panel itself is in
+# not cockpit-firewalld, which opens the firewall's default zone (public) for
+# Cockpit: tc-benchtop-settings allows Cockpit from the home and work zones
+# only (tcbl-cockpit.xml). The firewall panel itself is in
 # cockpit-networkmanager
-Requires:       cockpit-firewalld
 Requires:       cockpit-machines
 Requires:       cockpit-networkmanager
 Requires:       cockpit-podman
