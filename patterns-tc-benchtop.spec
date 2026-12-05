@@ -103,7 +103,6 @@ Requires:       group(nobody)
 Requires:       user(nobody)
 Requires:       busybox
 Requires:       chrony
-# curl indirectly needed by ignition via dracut's url-lib
 Requires:       curl
 Requires:       glibc-locale-base
 Requires:       glibc-locale
@@ -186,8 +185,6 @@ Requires:       plymouth
 ## (verbatim kernel.org 6.18.y) once that package builds — M2
 ## images bake kernel-lts as the default boot entry.
 Requires:       kernel-default
-Requires:       ignition-dracut
-Requires:       combustion
 # systemd components that Tumbleweed packages separately: the TPM2 measurement
 # and pcrlock services, sysupdate, oomd and others (systemd-repart itself comes
 # with udev)
