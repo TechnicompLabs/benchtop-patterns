@@ -130,7 +130,7 @@ Requires:       timezone
 Conflicts:      gettext-runtime-mini
 Conflicts:      krb5-mini
 # openSUSE:Factory prefers this build-only variant when building packages;
-# sleuthkit's libewf would otherwise bring it into the image
+# sleuthkit's libewf would otherwise bring it in
 Conflicts:      libuna1-mini
 Obsoletes:      suse-build-key < 12.1
 Requires:       yast2-logs
@@ -177,7 +177,8 @@ Requires:       sdbootutil-snapper
 Requires:       shim
 Requires:       uefi_mbr
 # Plymouth in the initrd (splash and graphical disk-password prompt); openSUSE
-# installs it through Supplements, which the image build does not pull in
+# installs it through Supplements, which TCBL's installation (required
+# packages only) does not follow
 Requires:       plymouth-dracut
 # Boot Screens
 Requires:       plymouth
@@ -391,8 +392,7 @@ Requires:       gnome-session-wayland
 # boo#1090117
 Requires:       flatpak
 # Flathub is added to each user's own installation
-# (configure-user-flathub.service in tc-benchtop-settings), not system-wide; config.kiwi keeps openSUSE's
-# flatpak-remote-flathub out
+# (configure-user-flathub.service in tc-benchtop-settings), not system-wide
 ## Requires:       gnome-branding-Aeon
 Requires:       gnome-color-manager
 #Requires:       gnome-packagekit
@@ -624,7 +624,7 @@ Requires:       NetworkManager-pppoe
 Requires:       NetworkManager-strongswan
 # strongSwan's editor plugins for GNOME Settings and the connection editor, and
 # its password prompt; openSUSE pulls this in only through Supplements, which
-# the image build does not follow
+# TCBL's installation (required packages only) does not follow
 Requires:       NetworkManager-applet-strongswan
 Requires:       NetworkManager-openvpn
 Requires:       NetworkManager-applet-openvpn
@@ -808,7 +808,7 @@ Requires:       intel-gpu-tools
 Requires:       amdgpu_top
 # Secure erase and sanitize come with the tools above: hdparm (ATA), nvme-cli
 # (NVMe) and sg3_utils (SCSI and SAS), plus blkdiscard (util-linux) and shred
-# (coreutils). config.kiwi installs MemTest86+ with its boot entry.
+# (coreutils).
 
 ### Build tools
 # C and C++ compilers: Homebrew requires a system compiler, and pip, npm,
@@ -901,7 +901,7 @@ Requires:       sqlite3
 # but no CUDA or ROCm.
 Requires:       llamacpp
 # the Vulkan backend (AMD, Intel and NVIDIA GPUs): libggml only recommends it,
-# and the image is built without recommended packages
+# and TCBL installs required packages only
 Requires:       libggml-vulkan
 
 ### Gaming
