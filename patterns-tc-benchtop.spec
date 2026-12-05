@@ -654,9 +654,9 @@ Requires:       bind-utils
 Requires:       netcat-openbsd
 Requires:       socat
 Requires:       whois
-# Nmap (Nmap Public Source License) comes from Tumbleweed's non-oss
-# repository; its graphical front end, zenmap, is a separate package and is
-# not installed
+# Nmap (Nmap Public Source License): openSUSE builds it in
+# openSUSE:Factory:NonFree, and home:technicomp:benchtop links that package,
+# without its graphical front end, zenmap
 Requires:       nmap
 
 ### Remote access
